@@ -42,21 +42,6 @@ source .bashrc
 ```
 sudo reboot
 ```
-#### 2.添加桌面快捷方式
-也许是软件包没有完全适配树莓派的debian系统，clash安装后不会在桌面添加快捷方式，如需启动需要到
-```
-/usr/bin
-```
-目录下直接启动可执行文件，极为不方便，因此手动添加快捷方式直接在桌面启动
-1. 创建.desktop文件：在桌面创建一个新的文本文件，将其命名为clash，后缀改为.desktop，例如， clash.desktop
-2. 编辑.desktop文件：使用文本编辑器打开该文件，添加以下内容：
-```
-[Desktop Entry]
-Name=Clash Verge
-Comment=Clash For Raspi
-Exec=/usr/bin/clash-verge
-Icon=
-Terminal=false
-Type=Application
-Categories=Application;Development;
-```
+注意：这一步一定要做，否则会无法正常使用代理
+#### 2.导入配置文件
+从开始菜单可以打开clash，然后在订阅里导入订阅的网址即可导入配置文件，然后使用系统代理即可正常使用代理
